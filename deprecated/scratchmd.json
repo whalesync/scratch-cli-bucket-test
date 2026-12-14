@@ -18,5 +18,6 @@
     },
     "homepage": "https://github.com/whalesync/scratch-cli",
     "license": "Proprietary",
-    "description": "Sync local Markdown files with your CMS. (TEST RELEASE)"
+    "description": "Sync local Markdown files with your CMS. (TEST RELEASE)",
+    "notes": "scratchmd-test is no longer distributed and will not receive updates. Uninstall it with: scoop uninstall scratchmd"
 }
